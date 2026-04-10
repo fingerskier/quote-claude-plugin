@@ -1,4 +1,4 @@
-# software-quote-claude-plugin
+# quote-claude-plugin
 
 Claude plugin for building customer quotes
 * **Discovery** architecture, features, requirements
