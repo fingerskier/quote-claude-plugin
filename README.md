@@ -10,7 +10,7 @@ Claude plugin for building customer quotes
 * Base fee(s)
 * AI markup
 * Labor markup
-* Rick buffer %
+* Risk buffer %
 
 ## Proposed Calculation
 ```
